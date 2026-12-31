@@ -1,7 +1,7 @@
 // Plain-English summary of short-term rental rules by state. General information, not legal advice.
 // Every point is backed by an official government source (state, territory or council). No blogs or industry sites. Review and update regularly (last checked below).
-export const RULES_CHECKED = '15 December 2026';
-export const RULES_CHECKED_ISO = '2026-12-15'; // keep in step with RULES_CHECKED
+export const RULES_CHECKED = '1 January 2027';
+export const RULES_CHECKED_ISO = '2027-01-01'; // keep in step with RULES_CHECKED
 /** Days since the rules were last checked against official sources. Over 45 = overdue for review. */
 export const rulesAgeDays = () => Math.floor((Date.now() - new Date(`${RULES_CHECKED_ISO}T00:00:00+10:00`).getTime()) / 86400e3);
 export const RULES_STALE_DAYS = 45;
@@ -27,12 +27,12 @@ export const RULES: StateRules[] = [
       'Bookings of 21 or more consecutive nights don’t count toward the cap.',
       'In most of Byron Shire, unhosted stays are capped at 60 nights a year, from 23 September 2024 or your first renewal after that. Mapped precincts in and around Byron Bay town centre and Brunswick Heads allow unhosted stays all year.',
       'The property must meet the STRA fire safety standard, including interconnected smoke alarms and an evacuation plan.',
-      'Hosts must follow the Fair Trading code of conduct: give guests contact and emergency details, tell direct neighbours how to reach you, hold insurance for third-party injury or death that covers each stay, and be contactable from 8 am to 5 pm every day and for emergencies after hours. Serious breaches can put a host or guest on the exclusion register.',
+      'Hosts must follow the Fair Trading code of conduct: give guests contact and emergency details, tell direct neighbours how to reach you, hold insurance for third-party injury or death that is valid for the whole stay, and be contactable from 8 am to 5 pm every day and for emergencies after hours. Serious breaches can put a host or guest on the exclusion register.',
       'Strata schemes can pass a by-law banning short-term rentals in lots that aren’t the owner’s or occupier’s home. Hosted stays can’t be banned this way.',
     ],
     watch: [
       'The NSW Government is reviewing the STRA rules. No changes have been announced as law yet.',
-      'In April 2026, City of Sydney council asked for advice on whether it could ban short-term rentals of homes that aren’t someone’s main residence, for a set time or in some suburbs. Nothing has changed yet.',
+      'In December 2026, City of Sydney council asked for a study of a lower cap on unhosted stays, with a report due by 30 June 2027 that may include a planning proposal to change the cap. This followed an April 2026 request for advice on a time-limited or suburb-based ban. Nothing has changed yet.',
     ],
     faqs: [
       ['Do I need to register my Airbnb in NSW?', 'Yes. Every short-term rental in NSW must be registered on the NSW Planning Portal’s short-term rental accommodation register before you advertise it.'],
@@ -42,11 +42,13 @@ export const RULES: StateRules[] = [
     ],
     sources: [
       { label: 'NSW Department of Planning, Housing and Infrastructure: short-term rental accommodation', url: 'https://www.planning.nsw.gov.au/policy-and-legislation/housing/short-term-rental-accommodation' },
-      { label: 'NSW Department of Planning, Housing and Infrastructure: Byron Shire', url: 'https://www.planning.nsw.gov.au/the-planning-system/housing/short-term-rental-accommodation/byron-shire' },
+      { label: 'NSW Department of Planning, Housing and Infrastructure: Byron Shire', url: 'https://www.planning.nsw.gov.au/policy-and-legislation/housing/short-term-rental-accommodation/byron-shire' },
+      { label: 'NSW Department of Planning, Housing and Infrastructure: short-term rental accommodation FAQs (September 2024)', url: 'https://www.planning.nsw.gov.au/sites/default/files/2024-09/faq-short-term-rental-accommodation.pdf' },
       { label: 'NSW Government: host obligations for short-term rental accommodation', url: 'https://www.nsw.gov.au/housing-and-construction/short-term-rental-accommodation/host-obligations' },
       { label: 'NSW Government: code of conduct for the short-term rental accommodation industry', url: 'https://www.nsw.gov.au/housing-and-construction/property-professionals/code-of-conduct-for-short-term-rental-accommodation-industry' },
       { label: 'NSW Planning Portal: short-term rental accommodation register', url: 'https://www.planningportal.nsw.gov.au/stra' },
       { label: 'City of Sydney: council decision on short-term rental accommodation (April 2026)', url: 'https://meetings.cityofsydney.nsw.gov.au/ieDecisionDetails.aspx?ID=6600' },
+      { label: 'City of Sydney: council decision on short-term rental accommodation (December 2026)', url: 'https://meetings.cityofsydney.nsw.gov.au/ieDecisionDetails.aspx?ID=7021' },
     ],
   },
   {
@@ -61,18 +63,19 @@ export const RULES: StateRules[] = [
       'There is no statewide cap on nights.',
       'Some councils make you register a short stay with them each year. Bass Coast charges $600 a year for 1 to 4 bedrooms and $900 for 5 or more (2026–27). Mornington Peninsula also requires yearly registration, and Frankston charges $160 a year (2026–27). Check your council’s local laws and planning rules.',
     ],
-    watch: ['The Liberal and Nationals formed government after the November 2026 election. Before the election they said they would abolish the short stay levy. No bill has been introduced and the law hasn’t changed, so the levy still applies.'],
+    watch: ['The Liberal and Nationals formed government after the November 2026 election. Before the election they said they would abolish the short stay levy. No bill has been introduced, and the government’s December 2026 tax relief announcement didn’t include it. The law hasn’t changed, so the levy still applies.'],
     sources: [
       { label: 'State Revenue Office Victoria: understanding the short stay levy', url: 'https://www.sro.vic.gov.au/owning-property/short-stay-levy/understanding-short-stay-levy' },
       { label: 'State Revenue Office Victoria: short stay levy registration', url: 'https://www.sro.vic.gov.au/news/short-stay-levy-registration-now-open' },
       { label: 'State Revenue Office Victoria: short stay levy applies from 1 January 2025', url: 'https://www.sro.vic.gov.au/about-us/news-and-events/news/short-stay-levy-applies-1-january-2025' },
-      { label: 'State Revenue Office Victoria: notify that premises are not short stay accommodation', url: 'https://www.sro.vic.gov.au/owning-property/short-stay-levy/notify-premises-are-not-short-stay-accommodation' },
+      { label: 'State Revenue Office Victoria: notify that premises are not short stay accommodation', url: 'https://www.sro.vic.gov.au/short-stay-levy/complete-declaration-premises-are-not-short-stay-accommodation' },
       { label: 'Alpine Resorts Victoria: short stay levy update', url: 'https://www.alpineresorts.vic.gov.au/news/short-stay-levy-update' },
       { label: 'Premier of Victoria: new Liberal and Nationals government (3 December 2026)', url: 'https://www.premier.vic.gov.au/new-liberal-and-nationals-team-ready-deliver-government-works' },
       { label: 'Parliament of Victoria: Legislative Council Notice Paper No. 174 (30 July 2026, items 1319 and 1322 on the levy)', url: 'https://www.parliament.vic.gov.au/4a265f/globalassets/house-paper-documents/house-paper-7185/np174.pdf' },
+      { label: 'Premier of Victoria: tax relief for Victorian families and businesses (22 December 2026)', url: 'https://www.premier.vic.gov.au/tax-relief-victorian-families-and-businesses' },
       { label: 'Consumer Affairs Victoria: making rules to ban short stay accommodation', url: 'https://www.consumer.vic.gov.au/housing/owners-corporations/rules/making-rules-to-ban-short-stay-accommodation' },
-      { label: 'Bass Coast Shire Council: short stay rental accommodation', url: 'https://www.basscoast.vic.gov.au/community-support-services/local-laws/short-stay-rental-accommodation-ssra' },
-      { label: 'Bass Coast Shire Council: agenda with 2026–27 fees and charges (15 April 2026)', url: 'https://www.basscoast.vic.gov.au/assets/agendas-minutes/agendas/Agenda-15-April-2026.pdf' },
+      { label: 'Bass Coast Shire Council: short stay rental accommodation', url: 'https://www.basscoast.vic.gov.au/Living-in-Bass-Coast/Community-Safety/Short-Stay-Rental-Accommodation-SSRA' },
+      { label: 'Bass Coast Shire Council: fees and charges 2026–27', url: 'https://www.basscoast.vic.gov.au/files/assets/public/v/1/your-council/fees-and-charges-2026-27.pdf' },
       { label: 'Frankston City Council: short stay rental accommodation registration', url: 'https://www.frankston.vic.gov.au/Business-and-Growth/Starting-or-growing-your-business/Business-permits-and-regulations/Short-stay-rental-accommodation-registration' },
       { label: 'Mornington Peninsula Shire: short stay rental accommodation', url: 'https://www.mornpen.vic.gov.au/Online-Forms-and-Services/Short-Stay-Rental-Accommodation' },
     ],
@@ -82,7 +85,7 @@ export const RULES: StateRules[] = [
     summary: 'There is no statewide registration or night cap. Each council sets its own rules, and they vary a lot, so check yours before you list.',
     points: [
       'There are no statewide restrictions or register. A 2023 Queensland Government review found statewide limits wouldn’t suit every area. Councils set their own rules.',
-      'Brisbane City Council is not going ahead with its proposed Short Stay Accommodation Local Law 2025 at this time. Existing local laws still apply.',
+      'Brisbane City Council has no proposed short stay local law out for consultation. Existing local laws still apply. Renting out a whole house or unit short term is likely to count as short-term accommodation, which needs development approval from council.',
       'In Brisbane, homes and units let to paying guests are rated as transitory accommodation, which is charged at a higher rate than a standard home.',
       'Noosa requires a local law approval for short stay letting, renewed every year. For a house it costs $1,748 to apply and $800 a year to renew (2026–27 fees). You also need a contact person within 20 km who responds to complaints within 30 minutes, 24/7.',
       'In the Whitsundays, short-term accommodation needs council planning approval in all zones (small home-based stays excepted), plus a local law licence renewed every year. Since 30 March 2026, new short-term accommodation isn’t supported in the Low Density Residential zone, except in 10 mapped precincts with a history of holiday homes.',
@@ -90,9 +93,10 @@ export const RULES: StateRules[] = [
       'In apartments and townhouses, check your body corporate by-laws before listing.',
     ],
     sources: [
-      { label: 'Queensland Department of Planning: short-term rental accommodation review', url: 'https://www.planning.qld.gov.au/planning-issues-and-interests/short-term-rental-accommodation-review' },
-      { label: 'Brisbane City Council: proposed Short Stay Accommodation Local Law 2025', url: 'https://www.brisbane.qld.gov.au/laws-and-permits/local-laws/community-consultation-and-new-local-laws/proposed-short-stay-accommodation-local-law-2025' },
-      { label: 'Brisbane City Council: how rates are calculated', url: 'https://www.brisbane.qld.gov.au/about-council/rates-and-payments/how-rates-are-calculated' },
+      { label: 'Queensland Department of Planning: short-term rental accommodation review', url: 'https://planning.qld.gov.au/planning-issues-and-interests/short-term-rental-accommodation-review' },
+      { label: 'Brisbane City Council: community consultation and new local laws', url: 'https://www.brisbane.qld.gov.au/laws-and-permits/local-laws/community-consultation-and-new-local-laws/proposed-short-stay-accommodation-local-law-2025' },
+      { label: 'Brisbane City Council: holiday and short-term rentals', url: 'https://www.brisbane.qld.gov.au/node/57001/' },
+      { label: 'Brisbane City Council: how rates are calculated', url: 'https://brisbane.qld.gov.au/about-council/rates-and-payments/how-rates-are-calculated' },
       { label: 'Noosa Council: short stay letting', url: 'https://www.noosa.qld.gov.au/Planning-and-Development/Short-stay-letting-and-home-hosted-accommodation-local-law/Short-stay-letting' },
       { label: 'Noosa Council: short stay applications, fees and renewals', url: 'https://www.noosa.qld.gov.au/Planning-and-Development/Short-stay-letting-and-home-hosted-accommodation-local-law/Applications-fees-and-renewals' },
       { label: 'Whitsunday Regional Council: short-term accommodation', url: 'https://www.whitsundayrc.qld.gov.au/Economic-Development-Business-and-Planning/Building-and-Development/Short-Term-Accommodation' },
@@ -115,7 +119,7 @@ export const RULES: StateRules[] = [
       { label: 'WA Government: STRA registration and fees', url: 'https://www.wa.gov.au/organisation/department-of-local-government-industry-regulation-and-safety/registration-and-fees' },
       { label: 'WA Government: STRA advertising requirements', url: 'https://www.wa.gov.au/organisation/department-of-local-government-industry-regulation-and-safety/stra-advertising-requirements' },
       { label: 'WA Government: first infringement issued under short stay laws (August 2026)', url: 'https://www.wa.gov.au/government/announcements/first-infringement-issued-under-was-short-stay-laws' },
-      { label: 'Consumer Protection WA: managing short-term rental accommodation', url: 'https://www.consumerprotection.wa.gov.au/managing-short-term-rental-accommodation' },
+      { label: 'Consumer Protection WA: managing short-term rental accommodation', url: 'https://consumerprotection.wa.gov.au/managing-short-term-rental-accommodation' },
       { label: 'WA Department of Planning: STRA planning regulations', url: 'https://www.planning.wa.gov.au/planning-reform/short-term-rental-accommodation-planning-reforms' },
     ],
   },
@@ -125,47 +129,50 @@ export const RULES: StateRules[] = [
     points: [
       'You don’t need a planning permit if you let your own home only while you’re on holiday or temporarily away, or if you live there and host guests in no more than four bedrooms.',
       'Otherwise, you generally need a planning permit before operating a short stay in residential and similar zones.',
-      'Under the Short Stay Accommodation Act 2019, you must give booking platforms your permit number or exemption status, the full address, the number of guest bedrooms and whether it’s your main residence.',
+      'Under the Short Stay Accommodation Act 2019, you must give booking platforms your permit number, exemption status or existing use rights, the full address, the number of guest bedrooms and whether it’s your main residence.',
       'In Hobart, check your body corporate rules if the property is in a strata scheme. The council charges a different rate for homes with a planning permit for visitor accommodation.',
-      'In November 2026, Hobart City Council withdrew its proposed planning scheme change (PSA-25-3) that would have stopped new whole-home short stays in residential zones. The existing planning rules still apply.',
-      'There is no Tasmanian short stay levy. A proposed 5% levy (the Short Stay Levy Bill 2026) was voted down in Parliament in September 2026.',
+      'In November 2026, Hobart City Council withdrew its proposed planning scheme change (PSA-25-3) that would have stopped new whole-home short stays in residential zones. The Tasmanian Planning Commission closed the matter on 15 December 2026. The existing planning rules still apply.',
+      'There is no Tasmanian short stay levy. A proposed 5% levy (the Short Stay Levy Bill 2026) was defeated in the Legislative Council in September 2026.',
     ],
     sources: [
       { label: 'Tasmanian State Planning Office: short stay accommodation fact sheet (September 2025)', url: 'https://www.stateplanning.tas.gov.au/__data/assets/pdf_file/0009/605718/Short-Stay-Accommodation-fact-sheet-September-2025.PDF' },
       { label: 'Tasmanian Department of Treasury and Finance: Short Stay Levy Bill', url: 'https://www.treasury.tas.gov.au/economy/short-stay-levy-bill-2025-consultation' },
+      { label: 'Parliament of Tasmania: Short Stay Levy Bill 2026 (No. 13 of 2026)', url: 'https://parliament.tas.gov.au/bills/bills2026/short-stay-levy-bill-2026-13-of-2026' },
       { label: 'Premier of Tasmania: media release on the short stay levy vote (9 September 2026)', url: 'https://www.premier.tas.gov.au/latest-news/2026/september/labor-budget-hypocrisy-on-full-display' },
       { label: 'City of Hobart: council meeting news, PSA-25-3 withdrawn (30 November 2026)', url: 'https://www.hobartcity.com.au/Council/News-and-publications/Media-releases/News-from-tonight%E2%80%99s-Hobart-City-Council-meeting-30112026' },
-      { label: 'City of Hobart: visitor accommodation (Airbnb)', url: 'https://www.hobartcity.com.au/Development/Planning/Planning-guidelines-and-help/Visitor-accommodation-Airbnb' },
+      { label: 'Tasmanian Planning Commission: Hobart amendment PSA-25-3 (withdrawn)', url: 'https://www.planning.tas.gov.au/assessments-and-hearings/current-assessments-and-hearings/am-hob-psa-25-3' },
+      { label: 'City of Hobart: visitor accommodation', url: 'https://www.hobartcity.com.au/Development/Planning/Visitor-accommodation' },
     ],
   },
   {
     code: 'sa', name: 'South Australia',
     summary: 'There is currently no statewide short-term rental register or night cap. Check your council and any strata or community corporation rules.',
     points: [
-      'Rules are mostly set locally. Some councils, such as the Barossa, need development approval to use a home for short stays, whatever the number of guests. Check with your council.',
+      'Rules are mostly set locally. Changing a home’s use to tourist accommodation can need development approval from your council. The Barossa, for example, assesses these applications against the Planning and Design Code. Check with your council.',
       'For apartments and townhouses, check your strata or community corporation’s rules.',
     ],
-    watch: ['The SA Government plans a statewide short-stay accommodation register. Public consultation closed on 30 October 2026 and is under review. A code of conduct for hosts is also being considered. It isn’t law yet. No bill has been introduced and no start date has been set.'],
+    watch: ['The SA Government has said it will introduce a statewide short-stay accommodation register. Public consultation closed on 30 October 2026 and is under review. A code of conduct for hosts is also being considered. It isn’t law yet. No bill has been introduced and no start date has been set.'],
     sources: [
-      { label: 'Barossa Council: short-term accommodation', url: 'https://www.barossa.sa.gov.au/development-business/short-term-accommodation' },
+      { label: 'Barossa Council: Assessment Panel agenda, dwelling and tourist accommodation application (9 June 2026)', url: 'https://www.barossa.sa.gov.au/assets/meetings/2026/06-June/barossa-assessment-panel-02-june-2026/agendas/WEB-Agenda-9-June-2026-Barossa-Assessment-Panel.pdf' },
       { label: 'Consumer and Business Services SA: short-term rental register announcement (September 2026)', url: 'https://www.cbs.sa.gov.au/news/short-term-rental-register-to-help-address-rental-supply' },
       { label: 'YourSAy: short stay accommodation register consultation', url: 'https://yoursay.sa.gov.au/short-stay-accommodation-register' },
     ],
   },
   {
     code: 'act', name: 'Australian Capital Territory',
-    summary: 'A 5% levy applies to unhosted short-term rental bookings made through platforms, rising to 7.5% from 1 July 2027. There is no registration scheme or night cap.',
+    summary: 'A 5% levy applies to unhosted short-term rental bookings made through platforms. The government has announced a rise to 7.5% from 1 July 2027. There is no registration scheme or night cap.',
     points: [
-      'Since 1 July 2025, a 5% levy applies to bookings of not more than 28 continuous days for unhosted, self-contained homes made through a booking platform. The rate rises to 7.5% from 1 July 2027.',
+      'Since 1 July 2025, a 5% levy applies to bookings of not more than 28 continuous days for unhosted, self-contained homes made through a booking platform. The ACT Government has announced the rate will rise to 7.5% from 1 July 2027. The Act still sets 5%, and the new rate is yet to be formally set.',
       'The booking platform pays the levy, not the owner. Direct bookings with the owner and hosted stays (you stay there at the same time as guests) aren’t covered. There is no general exemption for your principal place of residence.',
-      'If the home isn’t your principal place of residence, check whether land tax applies, and check your owners corporation rules for units.',
+      'Land tax applies to a home that isn’t your principal place of residence, including one used for short-term rentals. Check your owners corporation rules for units.',
     ],
     sources: [
       { label: 'ACT Revenue Office: short-term rental accommodation levy', url: 'https://www.revenue.act.gov.au/business-taxes-and-levies/short-term-rental-accommodation-levy' },
       { label: 'ACT Revenue Office: ACT Budget 2026–27 updates', url: 'https://www.revenue.act.gov.au/about-the-act-revenue-office/news/act-budget-2026-27-updates' },
       { label: 'ACT Government: short-term rental accommodation levy announcement', url: 'https://www.cmtedd.act.gov.au/open_government/inform/act_government_media_releases/chris-steel-mla-media-releases/2025/short-term-rental-accommodation-levy-to-be-introduced-in-the-act' },
       { label: 'ACT Legislation Register: Short-Term Rental Accommodation Levy Act 2025', url: 'https://www.legislation.act.gov.au/DownloadFile/a/2025-12/current/PDF/2025-12.PDF' },
-      { label: 'ACT Revenue Office: land tax', url: 'https://www.revenue.act.gov.au/land-tax' },
+      { label: 'ACT Treasury: 2026–27 Budget Outlook (Box 3.1.2)', url: 'https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf' },
+      { label: 'ACT Revenue Office: about land tax', url: 'https://www.revenue.act.gov.au/rates-and-property-charges/land-tax/about-land-tax' },
     ],
   },
   {
